@@ -14,4 +14,4 @@ Website: https://familyos.datrangyenbai.com
 
 Contact: familyos@datrangyenbai.com
 
-Skiper is built and owned by Thien Khoi Mineral Co., Ltd, a self-funded company founded in 2023.
+Skiper is built and owned by THIEN KHOI MINERAL XNK COMPANY LIMITED, a self-funded company founded in 2023.
